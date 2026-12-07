@@ -1,0 +1,212 @@
+.hero {
+  position: relative;
+  min-height: 900px;
+  background: #000 url("../img/hero-bg.jpg") center bottom/cover no-repeat;
+  overflow: hidden;
+}
+
+.hero__inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: calc(100% - 2 * clamp(20px, 3.4vw, 64px));
+  min-height: 900px;
+  margin: 0 auto;
+  padding: 190px 0 70px 6%;
+}
+
+.hero h1 {
+  max-width: 760px;
+  font-size: clamp(42px, 5.6vw, 80px);
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -1px;
+}
+
+.hero__lead {
+  margin-top: 44px;
+  font-size: 18px;
+  line-height: 1.5;
+  max-width: 330px;
+}
+.hero__lead mark {
+  padding: 1px 8px;
+  border-radius: 6px;
+  background: #7b3ff2;
+  color: #fff;
+}
+.hero__lead a {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 4px;
+}
+.hero__lead img {
+  width: 36px;
+  height: 10px;
+}
+
+.hero__scroll {
+  position: absolute;
+  right: 0;
+  top: 46%;
+  width: 70px;
+  height: 70px;
+  border: 1px solid rgba(255, 255, 255, 0.5019607843);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  transition: background 0.25s, transform 0.25s;
+}
+.hero__scroll:hover {
+  background: rgba(255, 255, 255, 0.1490196078);
+  transform: translateY(4px);
+}
+
+.exchanges {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: auto;
+}
+
+.exchange {
+  position: relative;
+  height: 88px;
+  border-radius: 24px;
+  background: rgba(10, 10, 18, 0.8509803922);
+  display: grid;
+  place-items: center;
+  transition: background 0.25s, transform 0.25s;
+}
+.exchange img {
+  width: auto;
+  max-width: 76%;
+  height: 24px;
+  object-fit: contain;
+}
+.exchange:hover {
+  background: #17112b;
+  transform: translateY(-4px);
+}
+
+.exchange--soon {
+  background: rgba(10, 10, 18, 0.6);
+}
+
+.exchange__badge {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  padding: 1px 8px;
+  border-radius: 6px;
+  background: #4a2ba8;
+  font-size: 9px;
+}
+
+.manage {
+  position: relative;
+  z-index: 2;
+  margin-top: -60px;
+  padding: 110px 0 110px;
+  border-radius: 48px 48px 0 0;
+  background: #000;
+  text-align: center;
+}
+.manage h2 {
+  max-width: 880px;
+  margin: 0 auto;
+  font-size: clamp(32px, 4.4vw, 64px);
+  line-height: 1.15;
+}
+
+.manage__media {
+  position: relative;
+  width: min(720px, 100%);
+  margin: 60px auto 0;
+}
+.manage__media > img {
+  width: 100%;
+  mix-blend-mode: screen;
+  -webkit-mask-image: radial-gradient(ellipse 70% 70% at 50% 50%, #000 62%, transparent 100%);
+  mask-image: radial-gradient(ellipse 70% 70% at 50% 50%, #000 62%, transparent 100%);
+}
+.manage__media .play {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+}
+
+.numbers {
+  position: relative;
+  min-height: 920px;
+  margin: 0 auto;
+}
+
+.numbers::before {
+  content: "";
+  position: absolute;
+  inset: 70px 0 0 0;
+  background: url("../img/numbers-bg.jpg") right top/cover no-repeat;
+  opacity: 0.95;
+  border-radius: 0 0 30px 30px;
+}
+
+.numbers__body {
+  position: relative;
+  padding: 70px 40px 40px;
+  min-height: 850px;
+}
+
+.numbers__big {
+  font-size: clamp(60px, 11.8vw, 170px);
+  font-weight: 300;
+  line-height: 1;
+  letter-spacing: -3px;
+}
+
+.numbers__label {
+  margin-top: 26px;
+  font-size: 32px;
+  line-height: 1.2;
+  max-width: 260px;
+}
+
+.numbers__note {
+  position: absolute;
+  left: 40px;
+  bottom: 200px;
+  max-width: 120px;
+  font-size: 11px;
+  color: #777;
+}
+
+.numbers__cards {
+  position: absolute;
+  right: 40px;
+  bottom: 40px;
+  display: flex;
+  gap: 18px;
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 330px;
+  height: 262px;
+  padding: 34px;
+  border: 1px solid #3a2b66;
+  border-radius: 30px;
+  background: rgba(0, 0, 0, 0.7019607843);
+}
+.stat-card strong {
+  font-size: 58px;
+  font-weight: 300;
+  line-height: 1;
+}
+.stat-card span {
+  font-size: 13px;
+  max-width: 120px;
+  line-height: 1.3;
+}

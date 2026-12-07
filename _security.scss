@@ -1,0 +1,130 @@
+// Security and partners
+@use "variables" as *;
+
+.security {
+  margin: 60px auto 0;
+  .sec-head__title {
+    font-size: clamp(36px, 5.6vw, 80px);
+    font-weight: 300;
+    line-height: 1;
+  }
+}
+
+.security__body {
+  display: grid;
+  grid-template-columns: 1fr repeat(2, minmax(0, 285px));
+  gap: 38px;
+  align-items: start;
+  padding: 20px 40px 60px;
+  min-height: 740px;
+}
+
+.security__art {
+  grid-row: span 2;
+  justify-self: center;
+  align-self: center;
+  img {
+    width: min(460px, 100%);
+    mix-blend-mode: screen;
+    -webkit-mask-image: radial-gradient(ellipse 72% 72% at 50% 50%, #000 62%, transparent 100%);
+    mask-image: radial-gradient(ellipse 72% 72% at 50% 50%, #000 62%, transparent 100%);
+  }
+}
+
+.sec-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 370px;
+  padding: 28px 26px;
+  border: 1px solid $border;
+  border-radius: 28px;
+  transition: border-color .25s, transform .25s;
+  h3 {
+    font-size: 22px;
+    font-weight: 400;
+  }
+  img {
+    width: 78px;
+    margin: 18px 0;
+  }
+  p {
+    font-size: 12px;
+    line-height: 1.45;
+    color: #bdb8cf;
+  }
+  &:hover {
+    border-color: $violet;
+    transform: translateY(-5px);
+  }
+}
+
+.partners {
+  min-height: 600px;
+  margin: 30px auto 0;
+  padding: 34px 54px 60px;
+  border-radius: 40px;
+  background: linear-gradient(135deg, #5a2dc0 0%, #8a6fd6 70%, #a891e6 100%);
+}
+
+.partners__top {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+  h2 {
+    font-size: clamp(44px, 6.4vw, 92px);
+    font-weight: 300;
+    line-height: 1;
+    letter-spacing: -2px;
+  }
+  p {
+    max-width: 610px;
+    margin-top: 10px;
+    font-size: 30px;
+    line-height: 1.15;
+    color: #ffffffa6;
+    strong {
+      color: #fff;
+      font-weight: 500;
+    }
+  }
+}
+
+.partners__list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(16px, 2.8vw, 38px);
+  margin-top: 110px;
+}
+
+.partner {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: center;
+  span {
+    font-size: 10px;
+    color: #ffffff80;
+  }
+}
+
+.partner__logo {
+  height: 166px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #ffffff3d;
+  border-radius: 30px;
+  background: #ffffff12;
+  transition: background .25s, transform .25s;
+  img {
+    width: auto;
+    max-width: 76%;
+    height: 30px;
+    object-fit: contain;
+  }
+  &:hover {
+    background: #ffffff26;
+    transform: translateY(-5px);
+  }
+}

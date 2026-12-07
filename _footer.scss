@@ -1,0 +1,113 @@
+// Footer
+@use "variables" as *;
+
+.footer {
+  margin-top: 40px;
+  padding: 30px var(--gutter) 38px;
+  border-radius: 30px 30px 0 0;
+  background: #141318;
+  display: grid;
+  grid-template-columns: 1.15fr 1.4fr .95fr .85fr auto;
+  grid-template-areas: "brand contact documents platform account"
+                       "copy  contact documents platform account";
+  grid-template-rows: 1fr auto;
+  gap: 14px clamp(16px, 2vw, 40px);
+}
+
+.footer__brand {
+  grid-area: brand;
+  img { width: 145px; }
+}
+
+.footer__copy {
+  grid-area: copy;
+  font-size: 12px;
+  color: $muted;
+}
+
+.footer__contact {
+  grid-area: contact;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer__documents { grid-area: documents; }
+.footer__platform { grid-area: platform; }
+
+.footer__title {
+  margin-bottom: 12px;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.footer__text {
+  max-width: 110px;
+  line-height: 1.2;
+  margin-bottom: 18px;
+  font-size: 13px;
+  color: #bdb8cf;
+}
+
+.footer__social {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 22px;
+  li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+  }
+  img {
+    width: 32px;
+    height: 32px;
+    transition: transform .2s;
+  }
+  img:hover {
+    transform: translateY(-3px);
+  }
+  span {
+    font-size: 8px;
+    color: $lavender;
+  }
+}
+
+.footer__mail {
+  margin-top: auto;
+  font-size: 14px;
+  transition: color .2s;
+  &:hover {
+    color: $lavender;
+  }
+}
+
+.footer__list {
+  display: grid;
+  gap: 5px;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.footer__list a {
+  font-size: 12px;
+  color: #bdb8cf;
+  transition: color .2s;
+  &:hover {
+    color: #fff;
+  }
+}
+
+.footer__cta {
+  grid-area: account;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  a {
+    font-size: 17px;
+    transition: color .2s;
+    &:hover {
+      color: $lavender;
+    }
+  }
+}

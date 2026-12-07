@@ -1,0 +1,29 @@
+// Call to action
+@use "variables" as *;
+
+.try {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 780px;
+  margin: 30px auto 0;
+  padding: 110px 20px 90px;
+  border-radius: 40px;
+  background: #000 url("../img/cta-bg.jpg") center / cover no-repeat;
+  text-align: center;
+  overflow: hidden;
+  h2 {
+    font-size: clamp(38px, 5.6vw, 80px);
+    line-height: 1.15;
+  }
+}
+
+.try__tag {
+  position: absolute;
+  left: 34px;
+  top: 28px;
+  font-size: 13px;
+  color: #aaa;
+}

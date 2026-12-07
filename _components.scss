@@ -1,0 +1,113 @@
+// Shared components: buttons, headings, cards, animation helper
+@use "variables" as *;
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  min-height: 76px;
+  padding: 0 64px;
+  border: 0;
+  border-radius: 999px;
+  background: $violet-dark;
+  color: #fff;
+  font-size: 26px;
+  font-weight: 400;
+  cursor: pointer;
+  transition: background .25s, transform .25s, box-shadow .25s;
+  img {
+    width: 40px;
+    height: 12px;
+  }
+  &:hover {
+    background: $violet;
+    transform: translateY(-3px);
+    box-shadow: 0 16px 40px #7b3ff266;
+  }
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  padding: 11px 24px;
+  border: 1px solid #ffffff66;
+  border-radius: 999px;
+  background: none;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background .2s, border-color .2s;
+  img {
+    width: 28px;
+    height: 10px;
+  }
+  &:hover {
+    background: #ffffff1f;
+    border-color: #fff;
+  }
+}
+
+.gradient {
+  background: linear-gradient(90deg, #d9ccff 0%, #9a76f2 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.accent {
+  color: $lavender;
+}
+
+.play {
+  width: 76px;
+  height: 76px;
+  border: 0;
+  border-radius: 50%;
+  background: $violet;
+  display: grid;
+  place-items: center;
+  transition: transform .25s, box-shadow .25s;
+  img {
+    width: 26px;
+    height: 26px;
+    pointer-events: none;
+  }
+  &:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 0 12px #7b3ff233;
+  }
+}
+
+.sec-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border: 1px solid $border;
+  border-bottom: 0;
+  border-radius: 30px 30px 0 0;
+  padding: 22px 34px 0;
+}
+
+.sec-head__title {
+  font-size: 44px;
+  font-weight: 400;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.sec-head__tag {
+  margin-top: 10px;
+  font-size: 13px;
+  color: $muted;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity .8s ease, transform .8s ease;
+  &.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+}
